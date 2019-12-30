@@ -1,0 +1,1 @@
+Visit the [support forum](https://forums.indigodomo.com/viewforum.php?f=323) to discuss the plugin with the developer and other users.
